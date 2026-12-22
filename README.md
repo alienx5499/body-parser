@@ -37,8 +37,7 @@ This module provides the following parsers:
   * [URL-encoded form body parser](#bodyparserurlencodedoptions)
 
 All parsers support automatic inflation of `gzip`, `br` (brotli), `deflate`
-and `zstd` encodings. `zstd` is available in Node.js `^22.15.0` and
-`>=23.8.0`.
+and `zstd` encodings.
 
 Other body parsers you might be interested in:
 
